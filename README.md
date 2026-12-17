@@ -2,6 +2,6 @@
 
 <img width="3464" height="1948" alt="border thing (1)" src="https://github.com/user-attachments/assets/cf94be99-4307-4e39-a9a1-087535f4ba40" />
 
-12/14/26: yada yada hi I'm sol aka lemon aka another name you might have known me as i love lemons and I love Philemon's altar with my life especially homunculus bc hes so cute and I hated that Philemon died in Azoth's theorem ok
+<img width="3464" height="1948" alt="border thing_20261217023438" src="https://github.com/user-attachments/assets/6db3baba-7d0d-45d5-a2bd-555450f7b0bd" />
 
-im still in the middle of making this repository #aesthetic and its lwk the middle of the night and im doing this on my phone uh I give up for now maybe ill come back to this later to finish it #yolo
+12/17/26: does this look cute? 🥺🥺 lwk still not done idk what to do now
